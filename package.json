@@ -13,5 +13,9 @@
     "@types/react": "^16.9.41",
     "parcel-bundler": "^1.12.4",
     "typescript": "^3.9.6"
+  },
+  "resolutions": {
+    "node-forge": "1.4.5",
+    "**/source-map-resolve/decode-uri-component": "file:./tools/source-map-decoder"
   }
 }
