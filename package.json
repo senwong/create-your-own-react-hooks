@@ -7,11 +7,15 @@
     "react-reconciler": "^0.25.1"
   },
   "scripts": {
-    "dev": "parcel src/index.html"
+    "dev": "vite src",
+    "build": "vite build src --outDir ../dist --emptyOutDir --base ./"
   },
   "devDependencies": {
     "@types/react": "^16.9.41",
-    "parcel-bundler": "^1.12.4",
-    "typescript": "^3.9.6"
+    "typescript": "^3.9.6",
+    "vite": "8.4.2"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
   }
 }
